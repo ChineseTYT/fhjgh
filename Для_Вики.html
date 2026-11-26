@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Я люблю только тебя, Вика ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at center, #2b0918 0%, #0d0208 100%);
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+        .hearts-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .floating-heart {
+            position: absolute;
+            bottom: -50px;
+            color: rgba(255, 77, 121, 0.35);
+            animation: floatUp linear infinite;
+        }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(0.8) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-110vh) scale(1.3) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        .card {
+            max-width: 780px;
+            margin: 40px 20px;
+            padding: 50px 45px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 77, 121, 0.35);
+            border-radius: 28px;
+            box-shadow: 0 0 60px rgba(255, 42, 109, 0.3);
+            text-align: center;
+            z-index: 10;
+            animation: fadeIn 1.8s ease-out;
+        }
+        .heart {
+            font-size: 75px;
+            animation: pulse 1.2s infinite;
+            margin-bottom: 10px;
+            display: inline-block;
+            filter: drop-shadow(0 0 18px rgba(255, 50, 100, 0.8));
+        }
+        h1 {
+            font-size: 40px;
+            color: #ff4d79;
+            text-shadow: 0 0 25px rgba(255, 77, 121, 0.7);
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+        p {
+            font-size: 19px;
+            line-height: 1.8;
+            color: #f7e8ed;
+            margin-bottom: 22px;
+            text-align: left;
+        }
+        .highlight {
+            text-align: center;
+            font-size: 25px;
+            font-weight: bold;
+            color: #ff85a6;
+            margin: 35px 0;
+            padding: 18px;
+            background: rgba(255, 77, 121, 0.12);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 77, 121, 0.25);
+            text-shadow: 0 0 15px rgba(255, 128, 160, 0.5);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>Я люблю только тебя, Вика!</h1>
+        
+        <p>Вика, знаешь, иногда я останавливаюсь посреди всей этой ежедневной суеты и вдруг ловлю себя на мысли о том, насколько сильно ты изменила мою жизнь. Мне хочется сказать тебе кое-что очень важное — так, чтобы ты почувствовала каждую букву и поняла, насколько глубоко это живет внутри меня.</p>
+        
+        <p class="highlight">Я люблю только тебя, Вика, и никого больше!</p>
+        
+        <p>В этом огромном мире миллиарды людей, тысячи случайных взглядов, разговоров, лиц и дорог. Но среди всего этого бесконечного шума для меня существуешь только ты одна. Моему сердцу не нужен выбор, ему не нужно искать кого-то еще, сравнивать или сомневаться — оно уже выбрало тебя, и этот выбор окончательный и навсегда. Все мои мысли, вся моя нежность, вся моя забота и всё мое тепло принадлежат исключительно тебе.</p>
+        
+        <p>Я люблю в тебе абсолютно всё. Люблю то, как звучит твой голос, когда ты радуешься или когда устала. Люблю твои глаза, в которых я вижу свой самый родной и безопасный дом. Люблю твою улыбку, которая способна за одну секунду разогнать самую тяжелую тучу в моей голове. Я люблю твои привычки, твои мечты, твой характер — каждую черточку, из которой складываешься ты. Для меня во всей Вселенной нет никого красивее, ближе и дороже тебя.</p>
+        
+        <p>До встречи с тобой я и представить не мог, что можно чувствовать такую глубину и такое тепло одновременно. Рядом с тобой мне больше никто не нужен. Никто другой никогда не займет твое место в моей душе — там просто нет места ни для кого, кроме тебя. Когда я думаю о будущем, в каждой моей мечте и в каждом моем дне есть ты. Я хочу проходить с тобой через всё, держать тебя за руку и никогда не отпускать.</p>
+        
+        <p>Если бы мне дали возможность прожить эту жизнь заново и выбрать кого угодно на всей планете — я бы без секунды колебаний снова и снова выбирал только тебя. В любой день, в любое время, при любых обстоятельствах.</p>
+        
+        <p class="highlight">Мое сердце бьется только для тебя, Вика.<br>Я люблю только тебя и никого больше. Навсегда! ❤️</p>
+    </div>
+
+    <script>
+        const bg = document.getElementById('heartsBg');
+        for (let i = 0; i < 25; i++) {
+            const h = document.createElement('div');
+            h.className = 'floating-heart';
+            h.innerHTML = '❤';
+            h.style.left = Math.random() * 100 + 'vw';
+            h.style.fontSize = (Math.random() * 24 + 14) + 'px';
+            h.style.animationDuration = (Math.random() * 8 + 6) + 's';
+            h.style.animationDelay = (Math.random() * 5) + 's';
+            bg.appendChild(h);
+        }
+    </script>
+</body>
+</html>
